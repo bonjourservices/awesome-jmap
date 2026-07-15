@@ -70,15 +70,16 @@ This list focuses on software with native JMAP support, JMAP-focused developer l
 - [Cypht](https://github.com/cypht-org/cypht) - Lightweight open source webmail aggregator with JMAP support.
 - [Group-Office](https://github.com/Intermesh/groupoffice) - Open source groupware platform with JMAP support.
 - [JMAP Webmail](https://github.com/root-fr/jmap-webmail) - Privacy-focused webmail client with real-time push support.
+- [Kolumba](https://github.com/satriadhikara/kolumba) - Webmail client purpose-built for Stalwart Mail Server with native JMAP.
+- [Leithmail](https://github.com/leithmail/leithmail) - Cross-platform JMAP email client for web, Android, and iOS built with Dart/Flutter.
 - [Ltt.rs](https://codeberg.org/iNPUTmice/lttrs-android) - Android email client.
 - [Mailtemi](https://mailtemi.com/) - Native mobile and desktop mail client with JMAP support.
 - [meli](https://meli.delivery/) - Terminal mail client written in Rust.
 - [Parula](https://parula.beonex.com/) - Cross-platform email app with chat, conferencing, and calendar support.
 - [Plume](https://plume.kler.dev/) - Native iOS and macOS email client with a privacy focus.
 - [ratatoskr](https://github.com/folknor/ratatoskr) - Rust desktop email client with JMAP, IMAP, Gmail, and Exchange/Graph support.
+- [Sterna Mail](https://codeberg.org/emon/sterna-mail) - Kotlin/Compose Android JMAP client, with IMAP/SMTP and OpenPGP support.
 - [Twake Mail Client](https://github.com/linagora/tmail-flutter) - Flutter-based JMAP client for Android, iOS, and the web.
-- [Kolumba](https://github.com/satriadhikara/kolumba) - Webmail client purpose-built for Stalwart Mail Server with native JMAP.
-- [Leithmail](https://github.com/leithmail/leithmail) - Cross-platform JMAP email client for web, Android, and iOS built with Dart/Flutter.
 
 ## Servers
 
