@@ -191,6 +191,7 @@ MCP (Model Context Protocol) servers expose JMAP email operations to AI assistan
 
 - [hyper-auth-proxy](https://crates.io/crates/hyper-auth-proxy) - Proxy that adds JWT bearer auth in front of Cyrus JMAP.
 - [IMAP-to-JMAP Proxy](https://github.com/stalwartlabs/imap-to-jmap) - Open source IMAP4-to-JMAP proxy.
+- [jmap-proxy-go](https://github.com/monperrus/jmap-proxy-go) - JMAP (RFC 8620 core + RFC 8621 mail) server in Go backed by plain IMAP + SMTP, with read, write, send, and push support.
 - [JMAP-to-IMAP Proxy](https://github.com/jmapio/jmap-perl) - JMAP server implementation backed by existing IMAP, CalDAV, and CardDAV stores.
 - [mailjail](https://github.com/akaihola/mailjail) - JMAP-IMAP proxy with restricted access, written in Python.
 - [roundcube-jmap](https://github.com/audriga/roundcube-jmap) - JMAP API plugin for Roundcube Webmail.
