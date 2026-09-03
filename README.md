@@ -69,6 +69,7 @@ This list focuses on software with native JMAP support, JMAP-focused developer l
 - [Bulwark Webmail](https://bulwarkmail.org/) - Modern JMAP-native webmail for Stalwart with mail, calendar, contacts, and files.
 - [Cypht](https://github.com/cypht-org/cypht) - Lightweight open source webmail aggregator with JMAP support.
 - [Group-Office](https://github.com/Intermesh/groupoffice) - Open source groupware platform with JMAP support.
+- [ihasmail](https://ihasmail.org/) - Immutable JMAP webmail for Stalwart; runs read-only with no database, no volume, and nothing to back up.
 - [JMAP Webmail](https://github.com/root-fr/jmap-webmail) - Privacy-focused webmail client with real-time push support.
 - [Ltt.rs](https://codeberg.org/iNPUTmice/lttrs-android) - Android email client.
 - [Mailtemi](https://mailtemi.com/) - Native mobile and desktop mail client with JMAP support.
