@@ -67,6 +67,7 @@ This list focuses on software with native JMAP support, JMAP-focused developer l
 
 - [aerc](https://aerc-mail.org/) - Terminal email client with JMAP support.
 - [Bulwark Webmail](https://bulwarkmail.org/) - Modern JMAP-native webmail for Stalwart with mail, calendar, contacts, and files.
+- [Cuttle Mail](https://cuttlemail.com/) - JMAP and IMAP mail client for iPhone, iPad and the web, with JMAP push.
 - [Cypht](https://github.com/cypht-org/cypht) - Lightweight open source webmail aggregator with JMAP support.
 - [Group-Office](https://github.com/Intermesh/groupoffice) - Open source groupware platform with JMAP support.
 - [JMAP Webmail](https://github.com/root-fr/jmap-webmail) - Privacy-focused webmail client with real-time push support.
